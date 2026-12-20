@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7d1d2">
+  <title>Panamar — Voce del verbo a mare · Menu</title>
+  <meta name="description" content="Panamar — Voce del verbo a mare. Panini di mare, sfizi, piatti di mare e dolci a Napoli (Vomero) e Pomigliano d'Arco.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Panamar Home">
+      <span class="brand-name">PANAMAR</span>
+      <span class="brand-claim">Voce del verbo a mare.</span>
+    </a>
+    <nav class="top-nav" aria-label="Navigazione principale">
+      <a href="#menu">Menu</a>
+      <a href="#sedi">Sedi</a>
+      <a class="nav-cta" href="https://glovoapp.com/it/it/napoli/stores/panamar-nap" target="_blank" rel="noopener" data-glovo-link>Glovo</a>
+    </nav>
+  </header>
+
+  <section class="store-bar" aria-label="Selettore sede">
+    <div class="store-switcher" role="tablist" aria-label="Scegli la sede Panamar">
+      <button type="button" class="store-pill is-active" role="tab" aria-selected="true" data-store="vomero">
+        Napoli · Vomero
+      </button>
+      <button type="button" class="store-pill" role="tab" aria-selected="false" data-store="pomigliano">
+        Pomigliano d'Arco
+      </button>
+    </div>
+    <p class="store-meta" id="store-meta" aria-live="polite">
+      <span class="status-dot" aria-hidden="true"></span>
+      Via A. Scarlatti 46/48 · Pranzo e cena tutti i giorni
+    </p>
+  </section>
+
+  <main id="top" class="hero-scroll">
+    <div class="stage">
+      <div class="copy">
+        <span class="eyebrow">PREMIUM · 16 €</span>
+        <h1>Lobster<br>Roll</h1>
+        <p class="hero-desc">American bun, astice canadese, crostacei, maionese ai limoni e sedano, insalata iceberg.</p>
+
+        <div class="layer-readout" aria-live="polite">
+          <span class="layer-step" id="layer-step">01 / 04</span>
+          <p class="label">American bun</p>
+        </div>
+
+        <div class="layer-dots" aria-hidden="true">
+          <span class="is-active"></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Sfoglia il menu</a>
+          <a class="btn btn-ghost" href="https://glovoapp.com/it/it/napoli/stores/panamar-nap" target="_blank" rel="noopener" data-glovo-link>Ordina su Glovo</a>
+        </div>
+      </div>
+
+      <div class="visual" aria-label="Composizione a strati del Lobster Roll Panamar">
+        <img src="assets/layer0.webp" alt="American bun">
+        <img src="assets/layer1.webp" alt="Maionese ai limoni e sedano">
+        <img src="assets/layer2.webp" alt="Insalata iceberg">
+        <img src="assets/layer3.webp" alt="Astice canadese e crostacei">
+        <img class="bun-front" src="assets/bun-front.webp" alt="">
+      </div>
+
+      <a class="scroll-hint" href="#menu">
+        <span>Scorri per comporre il panino</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+  </main>
+
+  <section id="menu" class="menu-section" aria-labelledby="menu-title">
+    <div class="section-head">
+      <span class="section-kicker" id="menu-kicker">I PANINI</span>
+      <h2 id="menu-title">Buoni come il mare l'ha fatti.</h2>
+      <p class="section-sub" id="menu-sub">Fresh fish and love since 2017 · Scegli la categoria per scoprire tutto il menu.</p>
+    </div>
+
+    <div class="menu-controls">
+      <div class="filter-tabs" role="tablist" aria-label="Filtra per categoria">
+        <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="panini">I Panini</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="sfizi">Gli Sfizi</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="piatti">Piatti di Mare</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="dolci">Dolci</button>
+        <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="all">Tutti</button>
+      </div>
+    </div>
+
+    <div class="menu-grid" id="menu-grid">
+      <!-- I PANINI · PREMIUM -->
+      <article class="menu-card is-featured" data-category="panini">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-premium">Premium</span>
+            <h3>Lobster roll</h3>
+          </div>
+          <span class="price">16 €</span>
+        </div>
+        <p class="ingredients">American bun, astice canadese, crostacei, maionese ai limoni e sedano, insalata iceberg.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Crostacei</li>
+          <li>Uova</li>
+          <li>Sedano</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-featured" data-category="panini">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-premium">Premium</span>
+            <h3>Crispy lobster roll</h3>
+          </div>
+          <span class="price">18 €</span>
+        </div>
+        <p class="ingredients">Lobster bun, astice canadese, maionese homemade, insalata, crispy bacon e patate fresche fritte.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Crostacei</li>
+          <li>Uova</li>
+        </ul>
+      </article>
+
+      <!-- I PANINI · CLASSICI -->
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-best">Bestseller 2017–2026</span>
+            <h3>Fuoritonno</h3>
+          </div>
+          <span class="price">13 €</span>
+        </div>
+        <p class="ingredients">Panino Panamar, tartare di tonno rosso, burrata affumicata D.O.P., pomodorini rossi semidried, crema di melanzane affumicate, rucola croccante.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Pesce</li>
+          <li>Latticini</li>
+        </ul>
+      </article>
+
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-best">Il più scelto</span>
+            <h3>Mezzosalmone</h3>
+          </div>
+          <span class="price">13 €</span>
+        </div>
+        <p class="ingredients">Panino Panamar, trancio di salmone alla piastra, primo sale, zucchine alla scapece, maionese homemade alla menta.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Pesce</li>
+          <li>Latticini</li>
+          <li>Uova</li>
+        </ul>
+      </article>
+
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-note">Non contiene spade</span>
+            <h3>Trentaspade</h3>
+          </div>
+          <span class="price">13 €</span>
+        </div>
+        <p class="ingredients">Panino Panamar, burger di pesce spada, patate al forno, maionese homemade ai limoni di Sorrento, insalata riccia.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Pesce</li>
+          <li>Uova</li>
+        </ul>
+      </article>
+
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <h3>Gambartino</h3>
+          </div>
+          <span class="price">13 €</span>
+        </div>
+        <p class="ingredients">Panino Panamar, gamberi fritti, burrata affumicata D.O.P., pomodori di Sorrento, pesto di basilico, olio al gambero.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Crostacei</li>
+          <li>Latticini</li>
+          <li>Frutta a guscio</li>
+        </ul>
+      </article>
+
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <h3>Posillipolp</h3>
+          </div>
+          <span class="price">13 €</span>
+        </div>
+        <p class="ingredients">Panino Panamar, polpo fritto, scarola napoletana, caciocavallo, olive nere taggiasche.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Molluschi</li>
+          <li>Latticini</li>
+        </ul>
+      </article>
+
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <h3>Baccalacciolo</h3>
+          </div>
+          <span class="price">11 €</span>
+        </div>
+        <p class="ingredients">Panino Panamar, baccalà fritto in crosta di olive nere taggiasche e cornflakes, salsa alla puttanesca, insalatina con aneto, songino e basilico.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Pesce</li>
+        </ul>
+      </article>
+
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <h3>Santatonno</h3>
+          </div>
+          <span class="price">11 €</span>
+        </div>
+        <p class="ingredients">Rosetta napoletana, burger di tonno, friarielli spadellati con aglio, olio e peperoncino, crema di friarielli e scamorza piastrata.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Pesce</li>
+          <li>Latticini</li>
+        </ul>
+      </article>
+
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-veg">Vegetariano</span>
+            <h3>Senzamare</h3>
+          </div>
+          <span class="price">9 €</span>
+        </div>
+        <p class="ingredients">Panino Panamar, cotoletta di patate e verdure, scamorza piastrata, pomodoro ramato e pesto di basilico.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Latticini</li>
+          <li>Frutta a guscio</li>
+        </ul>
+      </article>
+
+      <!-- I PANINI · EASY -->
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-easy">Easy</span>
+            <h3>Casteldeltonno</h3>
+          </div>
+          <span class="price">9 €</span>
+        </div>
+        <p class="ingredients">Rosetta napoletana, burger di tonno, crumble di bacon, patate al forno, scamorza piastrata.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Pesce</li>
+          <li>Latticini</li>
+        </ul>
+      </article>
+
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-easy">Easy</span>
+            <h3>Capodisalmone</h3>
+          </div>
+          <span class="price">9 €</span>
+        </div>
+        <p class="ingredients">Panino Panamar, cotoletta di salmone, friarielli spadellati con aglio olio e peperoncino, salsa aioli.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Pesce</li>
+          <li>Uova</li>
+        </ul>
+      </article>
+
+      <!-- PANAMARINO -->
+      <article class="menu-card" data-category="panini">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-kids">Panamarino</span>
+            <h3>Menu kids</h3>
+          </div>
+          <span class="price">10 €</span>
+        </div>
+        <p class="ingredients">Toast con prosciutto di tonno e formaggio fuso, patatine fritte e soft drink.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Pesce</li>
+          <li>Latticini</li>
+        </ul>
+      </article>
+
+      <!-- GLI SFIZI -->
+      <article class="menu-card is-hidden" data-category="sfizi">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-sfizio">Sfizio</span>
+            <h3>Patate fresche</h3>
+          </div>
+          <span class="price">5 €</span>
+        </div>
+        <p class="ingredients">Patate fritte, fresche, tagliate da noi e condite solo con sale e amore.</p>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="sfizi">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-sfizio">Crudo</span>
+            <h3>Tartare di tonno</h3>
+          </div>
+          <span class="price">9 €</span>
+        </div>
+        <p class="ingredients">Tartare di tonno, crema di friarielli e crumble di olive nere taggiasche.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="sfizi">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-sfizio">Crudo</span>
+            <h3>Tartare di salmone</h3>
+          </div>
+          <span class="price">8 €</span>
+        </div>
+        <p class="ingredients">Tartare di salmone con cialda soffiata al nero di seppia, sesamo tostato e maionese homemade alla menta.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+          <li>Molluschi</li>
+          <li>Sesamo</li>
+          <li>Uova</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="sfizi">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-sfizio">Sfizio</span>
+            <h3>Tataki di tonno</h3>
+          </div>
+          <span class="price">9 €</span>
+        </div>
+        <p class="ingredients">Tonno scottato, salsa di soia, insalatina mista di aneto e finocchietto.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+          <li>Soia</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="sfizi">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-sfizio">Fritto</span>
+            <h3>Gamberi fritti</h3>
+          </div>
+          <span class="price">6 €</span>
+        </div>
+        <p class="ingredients">Gamberi fritti accompagnati da salsa Panamar.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Crostacei</li>
+          <li>Glutine</li>
+          <li>Uova</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="sfizi">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-sfizio">Fritto</span>
+            <h3>Calamarelle dorate</h3>
+          </div>
+          <span class="price">8 €</span>
+        </div>
+        <p class="ingredients">Calamarelle fritte con maionese homemade ai limoni di Sorrento.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Molluschi</li>
+          <li>Glutine</li>
+          <li>Uova</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="sfizi">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-sfizio">Fritto</span>
+            <h3>Alici croccanti</h3>
+          </div>
+          <span class="price">5 €</span>
+        </div>
+        <p class="ingredients">Alici fritte con maionese homemade ai limoni di Sorrento.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+          <li>Glutine</li>
+          <li>Uova</li>
+        </ul>
+      </article>
+
+      <!-- I PIATTI DI MARE -->
+      <article class="menu-card is-hidden" data-category="piatti">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-lowkcal">Low Kcal</span>
+            <h3>Orata alla piastra</h3>
+          </div>
+          <span class="price">12 €</span>
+        </div>
+        <p class="ingredients">Trancio di orata, patate al forno, crostini di pane integrale.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+          <li>Glutine</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="piatti">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-lowkcal">Low Kcal</span>
+            <h3>Salmone alla piastra</h3>
+          </div>
+          <span class="price">14 €</span>
+        </div>
+        <p class="ingredients">Salmone alla piastra, patate al forno, insalatina mista, crumble di tarallini napoletani e maionese homemade ai limoni di Sorrento.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+          <li>Glutine</li>
+          <li>Frutta a guscio</li>
+          <li>Uova</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="piatti">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-lowkcal">Low Kcal</span>
+            <h3>Branzino alla piastra</h3>
+          </div>
+          <span class="price">12 €</span>
+        </div>
+        <p class="ingredients">Branzino alla piastra, patate al forno, crostini di pane integrale.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+          <li>Glutine</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="piatti">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-lowkcal">Low Kcal</span>
+            <h3>Scorfano alla piastra</h3>
+          </div>
+          <span class="price">12 €</span>
+        </div>
+        <p class="ingredients">Scorfano alla piastra, patate al forno e crostini di pane integrale.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+          <li>Glutine</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="piatti">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-lowkcal">Low Kcal</span>
+            <h3>Tagliata di tonno</h3>
+          </div>
+          <span class="price">14 €</span>
+        </div>
+        <p class="ingredients">Tonno scottato, scaglie di provolone, rucola e pomodorini. Scottato significa proprio scottato, se lo volete più cotto, ditecelo, lo facciamo.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+          <li>Latticini</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="piatti">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-lowkcal">Low Kcal</span>
+            <h3>Insalata di salmone</h3>
+          </div>
+          <span class="price">12 €</span>
+        </div>
+        <p class="ingredients">Insalata con tartare di salmone, nachos, avocado, terra di olive nere taggiasche, olio EVO alle olive taggiasche.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="piatti">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-lowkcal">Low Kcal</span>
+            <h3>Insalata di tonno</h3>
+          </div>
+          <span class="price">12 €</span>
+        </div>
+        <p class="ingredients">Tonno scottato e cous cous con verdure e ortaggi misti.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Pesce</li>
+          <li>Glutine</li>
+        </ul>
+      </article>
+
+      <article class="menu-card menu-card-addon is-hidden" data-category="piatti">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-veg">Contorni</span>
+            <h3>Verdure di stagione</h3>
+          </div>
+          <span class="price">+1 / +3 €</span>
+        </div>
+        <p class="ingredients">Aggiungine una, due o quante ne vuoi: Insalata verde (+1 €), Funghi trifolati (+2 €), Zucca grigliata (+2 €), Friarielli in padella (+3 €), Scarole con olive nere (+3 €).</p>
+        <p class="addon-ps">P.S. Se vicino al piatto vuoi del pane, è gratuito: basta chiederlo allo staff!</p>
+      </article>
+
+      <!-- I NOSTRI DOLCI -->
+      <article class="menu-card is-hidden" data-category="dolci">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-dolce">Dolce</span>
+            <h3>Panasoft</h3>
+          </div>
+          <span class="price">4 €</span>
+        </div>
+        <p class="ingredients">Gelato con crema di latte, praline di cioccolato e caramello, crumble di biscotto, sale maldon. Topping a scelta: Caramello salato o Cioccolato al latte.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Latticini</li>
+          <li>Glutine</li>
+        </ul>
+      </article>
+
+      <article class="menu-card is-hidden" data-category="dolci">
+        <div class="card-top">
+          <div>
+            <span class="badge badge-dolce">Dolce</span>
+            <h3>Panacrunch</h3>
+          </div>
+          <span class="price">4 €</span>
+        </div>
+        <p class="ingredients">Nidi di pasta frolla croccanti e ripieni di amore, dolcezza e cremosità. Tre pezzi, tre gusti diversi: Cioccolato fondente, Crema di pistacchio, Caramello salato.</p>
+        <ul class="allergens" aria-label="Allergeni">
+          <li>Glutine</li>
+          <li>Latticini</li>
+          <li>Uova</li>
+          <li>Frutta a guscio</li>
+        </ul>
+      </article>
+    </div>
+
+    <p class="allergen-note">
+      Hai allergie o intolleranze? Avvisa sempre il nostro staff prima di ordinare: alcuni piatti possono contenere tracce o variare in base alla disponibilità del giorno.
+    </p>
+  </section>
+
+  <section id="sedi" class="stores-section" aria-labelledby="sedi-title">
+    <div class="section-head section-head-light">
+      <span class="section-kicker">ORARI &amp; SEDI</span>
+      <h2 id="sedi-title">Due sedi, lo stesso mare.</h2>
+      <p class="section-sub">Passa al banco, ritira da asporto o ordina direttamente a casa con Glovo.</p>
+    </div>
+
+    <div class="stores-grid">
+      <article class="store-card is-selected" data-store-card="vomero">
+        <div class="store-card-head">
+          <span class="store-city">1) Napoli</span>
+          <h3>Vomero</h3>
+        </div>
+        <p class="store-address">Via Alessandro Scarlatti, 46/48<br>80127 Napoli (NA)</p>
+        <dl class="store-hours">
+          <div>
+            <dt>Pranzo</dt>
+            <dd>Aperti tutti i giorni</dd>
+          </div>
+          <div>
+            <dt>Cena</dt>
+            <dd>Aperti tutti i giorni</dd>
+          </div>
+        </dl>
+        <div class="store-card-actions">
+          <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&query=Panamar+Via+Alessandro+Scarlatti+46+Napoli" target="_blank" rel="noopener">Indicazioni</a>
+          <a class="btn btn-outline-light" href="https://glovoapp.com/it/it/napoli/stores/panamar-nap" target="_blank" rel="noopener">Ordina su Glovo</a>
+        </div>
+      </article>
+
+      <article class="store-card" data-store-card="pomigliano">
+        <div class="store-card-head">
+          <span class="store-city">2) Provincia di Napoli</span>
+          <h3>Pomigliano d'Arco</h3>
+        </div>
+        <p class="store-address">Via Mauro Leone, 30<br>80038 Pomigliano d'Arco (NA)</p>
+        <dl class="store-hours">
+          <div>
+            <dt>Pranzo</dt>
+            <dd>Dal mercoledì al sabato</dd>
+          </div>
+          <div>
+            <dt>Cena</dt>
+            <dd>Dal martedì alla domenica</dd>
+          </div>
+        </dl>
+        <div class="store-card-actions">
+          <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&query=Panamar+Via+Mauro+Leone+30+Pomigliano+d+Arco" target="_blank" rel="noopener">Indicazioni</a>
+          <a class="btn btn-outline-light" href="https://glovoapp.com/it/it/napoli/stores/panamar-nap" target="_blank" rel="noopener">Ordina su Glovo</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>PANAMAR</strong>
+        <p>Voce del verbo a mare · Fresh fish and love since 2017</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/panamarofficial/" target="_blank" rel="noopener">@panamarofficial</a>
+        <a href="https://www.panamar.love/" target="_blank" rel="noopener">panamar.love</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock" role="region" aria-label="Azioni rapide sede selezionata">
+    <a class="dock-btn dock-maps" id="dock-maps" href="https://www.google.com/maps/search/?api=1&query=Panamar+Via+Alessandro+Scarlatti+46+Napoli" target="_blank" rel="noopener">
+      Indicazioni · Vomero
+    </a>
+    <a class="dock-btn dock-glovo" id="dock-glovo" href="https://glovoapp.com/it/it/napoli/stores/panamar-nap" target="_blank" rel="noopener">
+      Ordina su Glovo
+    </a>
+  </div>
+
+  <script defer src="scroll.js"></script>
+</body>
+</html>
