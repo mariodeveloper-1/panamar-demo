@@ -28,7 +28,7 @@ function render() {
 
   layers.forEach((el, i) => {
     const t = reduce.matches || i === 0 ? 1 : Math.max(0, Math.min(1, p * 4 - i + 0.3));
-    el.style.setProperty('--y', `${(1 - t) * -120}px`);
+    el.style.setProperty('--y', `${(1 - t) * -55}%`);
     el.style.setProperty('--alpha', t);
   });
 }
