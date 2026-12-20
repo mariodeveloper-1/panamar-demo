@@ -20,6 +20,7 @@
 
 html {
   scroll-behavior: smooth;
+  overscroll-behavior-y: contain;
 }
 
 body {
@@ -29,6 +30,127 @@ body {
   font: 16px/1.45 var(--font-body);
   -webkit-font-smoothing: antialiased;
   padding-bottom: 84px;
+  overscroll-behavior-y: contain;
+}
+
+/* Branded Splash Loader & Pull-to-Refresh */
+.panamar-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--pink);
+  display: grid;
+  place-items: center;
+  transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+
+.panamar-splash.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.splash-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.mini-roll {
+  position: relative;
+  width: 96px;
+  height: 54px;
+  animation: roll-bob 0.9s ease-in-out infinite;
+}
+
+.mini-roll img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.mini-roll .mini-filling {
+  width: 68%;
+  left: 16%;
+  top: 4%;
+  transform: rotate(-8deg);
+}
+
+.splash-wordmark {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: 0.14em;
+  color: var(--blue);
+  animation: pulse-fade 0.9s ease-in-out infinite;
+}
+
+.ptr-indicator {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 90;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  transform: translateY(-76px);
+  opacity: 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.ptr-indicator.is-dragging {
+  transition: none;
+}
+
+.ptr-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px 8px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  border: 1px solid var(--blue-border);
+  box-shadow: 0 10px 28px rgba(0, 61, 166, 0.16);
+}
+
+.mini-roll-sm {
+  width: 44px;
+  height: 26px;
+  animation: none;
+}
+
+.ptr-indicator.is-refreshing .mini-roll-sm {
+  animation: roll-bob 0.65s ease-in-out infinite;
+}
+
+.ptr-label {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--blue);
+}
+
+@keyframes roll-bob {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-6px) scale(1.04);
+  }
+}
+
+@keyframes pulse-fade {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
 }
 
 a {
@@ -823,6 +945,10 @@ a {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .panamar-splash {
+    display: none;
   }
 
   .hero-scroll {

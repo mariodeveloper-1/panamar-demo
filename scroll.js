@@ -161,3 +161,76 @@ function applyFilter(filter) {
 filterTabs.forEach((tab) => {
   tab.addEventListener('click', () => applyFilter(tab.dataset.filter));
 });
+
+/* Splash Loader brandizzato (stile app) */
+const splash = document.getElementById('panamar-splash');
+if (splash) {
+  const hideSplash = () => splash.classList.add('is-done');
+  if (reduce.matches) {
+    hideSplash();
+  } else {
+    const minDelay = new Promise((r) => setTimeout(r, 650));
+    const pageReady = document.readyState === 'complete'
+      ? Promise.resolve()
+      : new Promise((r) => addEventListener('load', r, { once: true }));
+    Promise.all([minDelay, pageReady]).then(hideSplash);
+  }
+}
+
+/* Custom Pull-to-Refresh su mobile (Lobster Roll + PANAMAR) */
+const ptr = document.getElementById('ptr-indicator');
+const ptrLabel = document.getElementById('ptr-label');
+const PTR_THRESHOLD = 78;
+let ptrStartY = null;
+let ptrPull = 0;
+
+if (ptr) {
+  addEventListener('touchstart', (e) => {
+    if (window.scrollY <= 0 && e.touches.length === 1) {
+      ptrStartY = e.touches[0].clientY;
+      ptrPull = 0;
+    } else {
+      ptrStartY = null;
+    }
+  }, { passive: true });
+
+  addEventListener('touchmove', (e) => {
+    if (ptrStartY === null || e.touches.length !== 1) return;
+    const dy = e.touches[0].clientY - ptrStartY;
+    if (dy <= 0 || window.scrollY > 0) {
+      ptrPull = 0;
+      ptr.classList.remove('is-dragging');
+      ptr.style.transform = 'translateY(-76px)';
+      ptr.style.opacity = '0';
+      return;
+    }
+    if (dy > 8) {
+      e.preventDefault();
+      ptrPull = Math.min(110, dy * 0.55);
+      ptr.classList.add('is-dragging');
+      ptr.style.transform = `translateY(${ptrPull - 56}px)`;
+      ptr.style.opacity = String(Math.min(1, ptrPull / 45));
+      if (ptrLabel) {
+        ptrLabel.textContent = ptrPull >= PTR_THRESHOLD ? 'RILASCIA · PANAMAR' : 'PANAMAR';
+      }
+    }
+  }, { passive: false });
+
+  addEventListener('touchend', () => {
+    if (ptrStartY === null) return;
+    ptrStartY = null;
+    ptr.classList.remove('is-dragging');
+
+    if (ptrPull >= PTR_THRESHOLD) {
+      ptr.classList.add('is-refreshing');
+      ptr.style.transform = 'translateY(16px)';
+      ptr.style.opacity = '1';
+      if (ptrLabel) ptrLabel.textContent = 'AGGIORNO...';
+      setTimeout(() => location.reload(), 420);
+    } else {
+      ptr.style.transform = 'translateY(-76px)';
+      ptr.style.opacity = '0';
+    }
+    ptrPull = 0;
+  }, { passive: true });
+}
