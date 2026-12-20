@@ -177,9 +177,9 @@ if (splash) {
   }
 }
 
-/* Custom Pull-to-Refresh su mobile (Lobster Roll + PANAMAR) */
+/* Custom Pull-to-Refresh su mobile (solo Lobster Roll rotante centrato) */
 const ptr = document.getElementById('ptr-indicator');
-const ptrLabel = document.getElementById('ptr-label');
+const ptrRoll = document.getElementById('ptr-roll');
 const PTR_THRESHOLD = 78;
 let ptrStartY = null;
 let ptrPull = 0;
@@ -202,6 +202,7 @@ if (ptr) {
       ptr.classList.remove('is-dragging');
       ptr.style.transform = 'translateY(-76px)';
       ptr.style.opacity = '0';
+      if (ptrRoll) ptrRoll.style.transform = '';
       return;
     }
     if (dy > 8) {
@@ -210,8 +211,8 @@ if (ptr) {
       ptr.classList.add('is-dragging');
       ptr.style.transform = `translateY(${ptrPull - 56}px)`;
       ptr.style.opacity = String(Math.min(1, ptrPull / 45));
-      if (ptrLabel) {
-        ptrLabel.textContent = ptrPull >= PTR_THRESHOLD ? 'RILASCIA · PANAMAR' : 'PANAMAR';
+      if (ptrRoll) {
+        ptrRoll.style.transform = `rotate(${Math.round(ptrPull * 3.2)}deg)`;
       }
     }
   }, { passive: false });
@@ -222,14 +223,15 @@ if (ptr) {
     ptr.classList.remove('is-dragging');
 
     if (ptrPull >= PTR_THRESHOLD) {
+      if (ptrRoll) ptrRoll.style.transform = '';
       ptr.classList.add('is-refreshing');
       ptr.style.transform = 'translateY(16px)';
       ptr.style.opacity = '1';
-      if (ptrLabel) ptrLabel.textContent = 'AGGIORNO...';
-      setTimeout(() => location.reload(), 420);
+      setTimeout(() => location.reload(), 550);
     } else {
       ptr.style.transform = 'translateY(-76px)';
       ptr.style.opacity = '0';
+      if (ptrRoll) ptrRoll.style.transform = '';
     }
     ptrPull = 0;
   }, { passive: true });
